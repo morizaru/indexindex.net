@@ -1,0 +1,2 @@
+# Deny JSON, lock files, and temporary files, including authenticated requests.
+Require all denied
