@@ -4,3 +4,4 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.indexindex\.net$ [NC]
 RewriteCond %{THE_REQUEST} \s/+([^?\s]*)(?:\?[^\s]*)?\s
 RewriteRule ^ https://indexindex.net/%1 [R=301,L,NE]
+

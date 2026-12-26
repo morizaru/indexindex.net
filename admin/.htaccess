@@ -1,0 +1,9 @@
+AuthType Basic
+AuthName  "Restricted Page"
+Require valid-user
+AuthUserFile  /home/r1225606/.htpasswds/morizaru.net/indexindex/admin/.htpasswd
+
+AuthType Basic
+AuthName  "Restricted Page"
+Require valid-user
+AuthUserFile  /home/r1225606/.htpasswds/indexindex.net/admin/.htpasswd

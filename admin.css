@@ -1,0 +1,194 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    margin: 24px;
+    background: #f5f5f5;
+    color: #222;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.nav {
+    margin-bottom: 20px;
+}
+
+.nav a,
+.message a {
+    margin-right: 12px;
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav a:hover,
+.message a:hover {
+    text-decoration: underline;
+}
+
+.message {
+    padding: 12px;
+    background: #e8f5e9;
+    border: 1px solid #81c784;
+    margin-bottom: 16px;
+    border-radius: 4px;
+    line-height: 1.8;
+}
+
+.error {
+    padding: 12px;
+    background: #ffebee;
+    border: 1px solid #e57373;
+    color: #b00020;
+    margin-bottom: 16px;
+    border-radius: 4px;
+}
+
+.form-row {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: 1px solid #333;
+    background: #333;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #111;
+}
+
+.required {
+    color: #b00020;
+    font-size: 13px;
+}
+
+.help {
+    color: #666;
+    font-size: 13px;
+    margin-top: 4px;
+    line-height: 1.6;
+}
+
+.count {
+    margin-bottom: 16px;
+    color: #666;
+}
+
+.filter-box {
+    margin-bottom: 16px;
+}
+
+.filter-box input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    vertical-align: top;
+}
+
+th {
+    background: #eee;
+    text-align: left;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #333;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 4px;
+    margin-bottom: 4px;
+}
+
+.button-link:hover {
+    background: #111;
+    text-decoration: none;
+}
+
+button.delete-button {
+    padding: 6px 10px;
+    background: #b00020;
+    color: #fff;
+    border: 1px solid #b00020;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button.delete-button:disabled {
+    background: #aaa;
+    border-color: #aaa;
+    cursor: not-allowed;
+}
+
+.small {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    body {
+        margin: 8px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+}
